@@ -1,0 +1,19 @@
+AGENTS.md
+Allegato 0 - Dottrina di Legittimazione Fondamentale Sussidiaria.pdf
+Allegato 1 -  Segnalazione_27Marzo2025.pdf
+Allegato 1 - ANNEX A - Segnalazione_27Marzo2025.pdf
+Allegato 10 - TAR-RM.REGISTRO UFFICIALE.2025.0009629 (1).pdf
+Allegato 11 - Ricorso_ex art. 116 CPA a prot. 9629_2025 .pdf
+Allegato 12 - Risposta_Garante_27_Agosto_2025.pdf
+Allegato 2 - Risposta_Garante_04_Aprile_2025.pdf
+Allegato 3 - Contestazione_&_Richiesta_ATTI_08_Aprile_2025.pdf
+Allegato 4 - Esposto_GPDP_Grok_Xcom.pdf
+Allegato 5 - Ricorso_Commissione_Accesso_Documenti_Amministrativi.pdf
+Allegato 6 - Appello_Presidente_Repubblica_20Maggio2025.pdf
+Allegato 7 - Risposta Commissione Parlamentare.pdf
+Allegato 8 - Richiesta Evidenza Metodo Risk_Based_GPDP .pdf
+Allegato 9 - Dossier_ GROK  X.COM_Concentrazione_Procedimentale_Istanza_Cumulativa.pdf
+README.md
+census_after.txt
+census_agent.py
+census_before.txt
